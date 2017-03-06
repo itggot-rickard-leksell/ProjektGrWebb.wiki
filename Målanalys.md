@@ -1,4 +1,21 @@
 # Målanalys
 
 ### Företag
-InstantTaxi är ett företag som erbjuder omedelbart tillgängliga taxis vid din exakta position, så att du snabbt ta dig iväg till din destination. Välj en tillgänglig taxi, betala, vänta någon sekund och den är redo ute vid din position.
+InstantTaxi är ett företag som erbjuder omedelbart tillgängliga taxis vid din exakta position, så att du snabbt och smidigt kan betala och ta dig iväg till din destination. Välj en tillgänglig taxi, välj din destination och betala summan med telefonen, vänta någon sekund och den bilen är redo ute vid din position med förare. 
+
+### Deltagare
+Rickard Leksell
+
+### Målgrupper och deras mål
+Målgruppen för InstantTaxi är de som inte har tillgång till bil, inte har körkort och de som inte orkar eller har tid med att vänta/gå till en vanlig taxi. Målen för dessa personer är att snabbt kunna ta sig runt utan att behöva vänta på en taxi, om man till exempel har bråttom, samt att man lätt kan betala via sin mobil, vilket minskar risken för stöld.   
+
+### Företagets mål
+
+Företagets mål är att kunna erbjuda sin taxiservice så snabbt, säkert och prisvärt, som möjligt till sina kunder, så att båda partierna blir nöjda. InstantTaxi vill också ha en så lättillgänglig, användaranpassad och attraktiv hemsida/app så att användarna snabbt kan förstå hur applikationen fungerar.
+
+### Konflikter
+
+
+
+
+
