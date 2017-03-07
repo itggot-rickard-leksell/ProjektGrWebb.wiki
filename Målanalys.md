@@ -15,10 +15,6 @@ Företagets mål är att kunna erbjuda sin taxiservice så snabbt, säkert och p
 
 ### Konflikter
 
-Då InstantTaxi vill tjäna pengar
+Då InstantTaxi vill få så stor vinst som möjligt kan detta leda till att priset kan bli högt för användarna, och att de istället väljer en vanlig taxi. Därför måste företaget hitta ett så bra prissnitt per resa som möjligt så att båda parterna blir nöjda så att fler väljer InstantTaxi före vanliga, samt att företaget tjänar så mycket som möjligt. 
 
-
-
-
-
-
+Det kan även uppstå konflikter med användaranpassningen för hemsidan och appen. Dår InstantTaxi har såpass bred målgrupp kan det bli svårt att anpassa den för väldigt många. Därav bör man göra ett så vanligt gränssnitt som möjligt, så att funktionerna på appen lätt framgår för användarna.
