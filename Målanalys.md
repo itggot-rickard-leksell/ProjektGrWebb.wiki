@@ -15,6 +15,9 @@ Företagets mål är att kunna erbjuda sin taxiservice så snabbt, säkert och p
 
 ### Konflikter
 
+Då InstantTaxi vill tjäna pengar
+
+
 
 
 
