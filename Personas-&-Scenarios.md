@@ -5,4 +5,6 @@ Gustav är en 25 årig student från Göteborg. Han bor tillsammans i en lägenh
 
 **Sylvia Karlsson, 73**
 
+Sylvia är en 73 åring pensionär från Stockholm. Hon, tillsammans med sin man, brukar ofta göra olika aktiviteter under dagarna, såsom morgongympa, spela boule och promenera i parken med sina jämnåriga. 
+
 ### Scenarios
