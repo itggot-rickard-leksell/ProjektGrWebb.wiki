@@ -13,4 +13,8 @@ Sylvias mål med appen är att med sin man, snabbt ska kunna ta sig till de plat
 
 ### Scenarios
 
+## Gustav
+
+Det är måndag och klockan är åtta på morgonen. Gustav har prov första lektionen idag och får inte komma för sent. Det är mitten i november och det är just nu en snöstorm ute. Gustav står vid busskuren och fryser medan han väntar på sin buss. Han går in på sin mobil och ser att bussen har blivit inställd på grund av snökaoset. Han riskerar att bli försenad eller inte ens kunna komma till sin destination. Men, när han är inne på mobilen ser han en ny app som han installerat för några dagar sedan, InstantTaxi. Han går in på den och klickar vidare på appen. Några sekunder senare står det en taxi tillgänglig för honom vid busskuren. Han öppnar dörren och kliver in i värmen. Taxin åker sedan omedelbart till universitetet och Gustav kommer i tid inför provet.  
+
 
