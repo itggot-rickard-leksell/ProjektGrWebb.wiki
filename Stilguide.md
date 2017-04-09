@@ -70,6 +70,10 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 
 **Centrering:** Ikoner, text och annat skall vara centrerat i y-led för varje steg.
 
+## Lista
+Listor skall ha en subheader som visar information om listan.
+**Subheader:** Listans subheader skall ha höjden **36px** och ha samma bredd som listan.
+
 ## Navigation
 
 **Ikoner**: Vid navigationssidan skall ikonerna vara **24x24** och ha en margin på **16px** från vänstra kanten.
