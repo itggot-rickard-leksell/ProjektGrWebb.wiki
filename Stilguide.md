@@ -9,14 +9,16 @@
 * Segoe UI.  
 * Yo Gothic
 
+**Skugga:** Skuggor som får användas:
+* **Offset-x: 0, Offset-y: 3, Blur-radius: 6, Färg: #888888**  
+* **Offset-x: 0, Offset-y: 7, Blur-radius: 10, Färg #888888**  
+
 
 ## Actionbar
 **Höjd:** Höjden på actionbaren skall alltid vara **75px**, både på mobil och desktop. 
  
 **Ikoner:** Ikoner som befinner sig inuti actionbaren skall ha storleken **24x24.** 
-  
-**Skugga:** Actionbarens skugga skall vara: **Offset-x: 0, Offset-y: 3, Blur-radius: 6**  
-
+ 
 **Färg:** Den primära färgen för Cab+ är **#F2F2F2**, denna färg skall användas i actionbaren.
 
 **Textstorlek:** Text inuti actionbaren skall ha storleken **25px.**
@@ -40,7 +42,7 @@
 * 42px
 * 92px
 
-**Färg:** Alla knappar ska ha bakgrundsfärgen **#F2F2F2 eller vit/#FFFFFF**
+**Färg:** Alla knappar ska ha bakgrundsfärgen **#F2F2F2** eller **vit/#FFFFFF**
 
 
 
