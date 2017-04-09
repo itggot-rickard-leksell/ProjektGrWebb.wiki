@@ -76,7 +76,7 @@ Listor skall ha en subheader som visar information om listan.
 
 **Färg:** Bakgrunden på en lista skall vara vit/#FFFFFF.
 
-**Ikoner:** En lista med information skall alltid ha en informations-ikon till höger som man kan klicka på för att läsa mer. Ikonenerna i listan skall vara **18x18** och ha en ** 50% opacity. ** 
+**Ikoner:** En lista med information skall alltid ha en informations-ikon till höger som man kan klicka på för att läsa mer. Ikonenerna i listan skall vara **18x18** och ha en **50% opacity.**
 
 
 ## Navigation
