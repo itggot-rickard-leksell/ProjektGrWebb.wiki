@@ -22,6 +22,9 @@
 * **Offset-x: 0, Offset-y: 3, Blur-radius: 6, Färg: #888888**  
 * **Offset-x: 0, Offset-y: 7, Blur-radius: 10, Färg #888888**  
 
+**Avdelare/Dividers:** Mellan varje objekt i en lista/stegutföranden skall det finnas en avdelare. Bredden på denna skall vara hela listans bredd, och ha färgen #95989A. 
+
+
 ## Actionbar
 **Höjd:** Höjden på actionbaren skall alltid vara **75px**, både på mobil och desktop. 
  
@@ -52,11 +55,10 @@
 
 **Färg:** Alla knappar ska ha bakgrundsfärgen **#F2F2F2** eller **vit/#FFFFFF**
 
-## Listor
+## Stegutföranden/Steppers
 
-**Ikoner:** Varje lista skall innehålla bilder som representerar varje listobjekt. Storleken på dessa skall vara **24x24** med en margin från vänstra kanten på **7px.**
+**Ikoner:** Varje  skall innehålla bilder som representerar varje listobjekt. Storleken på dessa skall vara **24x24** med en margin från vänstra kanten på **7px.**
 
-**Avdelare:** Mellan varje objekt i listan skall det finnas en avdelare. Bredden på denna skall vara hela listans bredd, och ha färgen #95989A. 
 
 
 
