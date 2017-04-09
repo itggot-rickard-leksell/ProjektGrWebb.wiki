@@ -4,6 +4,13 @@
 
 **Bakgrund:** Bakgrundsfärgen skall alltid vara **#E6E6E6.**
 
+**Borders:** När borders används, skall de vara **1px** med färgen **#95989A** eller **svart/#000000**. Om kanterna skall vara rundade skall de vara någon av nedanstående:
+* 4px
+* 6px
+* 10px
+* 21px
+
+
 **Text:** All text som används får bara bestå av dessa fem olika fonts:   
 * Ebrima  
 * BigNoodleTitling  
@@ -45,7 +52,6 @@
 
 **Färg:** Alla knappar ska ha bakgrundsfärgen **#F2F2F2** eller **vit/#FFFFFF**
 
-**Borders:"" Alla borders skall vara 1px med färgen **#95989A** eller **svart/#000000**
 
 
 
