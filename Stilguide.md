@@ -33,6 +33,14 @@
 
 ## Knappar
 
+**Höjd:** Knappar på både mobil och desktop ska ha någon av följande höjd:
+* 24
+* 30
+* 32
+* 42
+* 92
+
+
 
 
 
