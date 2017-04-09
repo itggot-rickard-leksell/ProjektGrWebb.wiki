@@ -56,6 +56,7 @@
 
 **Ikoner:** Varje lista skall innehålla bilder som representerar varje listobjekt. Storleken på dessa skall vara **24x24** med en margin från vänstra kanten på **7px.**
 
+**Avdelare:** Mellan varje objekt i listan skall det finnas en avdelare. Bredden på denna skall vara hela listans bredd, och ha färgen #95989A. 
 
 
 
