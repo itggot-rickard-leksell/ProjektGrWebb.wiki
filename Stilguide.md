@@ -34,11 +34,13 @@
 ## Knappar
 
 **Höjd:** Knappar på både mobil och desktop ska ha någon av följande höjd:
-* 24
-* 30
-* 32
-* 42
-* 92
+* 24px
+* 30px
+* 32px
+* 42px
+* 92px
+
+**Färg:** Alla knappar ska ha bakgrundsfärgen **#F2F2F2 eller vit/#FFFFFF**
 
 
 
