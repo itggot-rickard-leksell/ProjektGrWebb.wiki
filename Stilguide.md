@@ -2,6 +2,8 @@
 
 ## Allmäna riktlinjer
 
+**Bakgrund:** Bakgrundsfärgen skall alltid vara **#E6E6E6.**
+
 **Text:** All text som används får bara bestå av dessa fem olika fonts:   
 * Ebrima  
 * BigNoodleTitling  
@@ -12,7 +14,6 @@
 **Skugga:** Skuggor som får användas:
 * **Offset-x: 0, Offset-y: 3, Blur-radius: 6, Färg: #888888**  
 * **Offset-x: 0, Offset-y: 7, Blur-radius: 10, Färg #888888**  
-
 
 ## Actionbar
 **Höjd:** Höjden på actionbaren skall alltid vara **75px**, både på mobil och desktop. 
@@ -43,6 +44,8 @@
 * 92px
 
 **Färg:** Alla knappar ska ha bakgrundsfärgen **#F2F2F2** eller **vit/#FFFFFF**
+
+**Borders:"" Alla borders skall vara 1px med färgen **#95989A** eller **svart/#000000**
 
 
 
