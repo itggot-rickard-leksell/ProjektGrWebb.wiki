@@ -2,11 +2,12 @@
 
 ## Allmäna riktlinjer
 
-**Text:** All text som används får bara bestå av dessa fyra olika fonts:   
+**Text:** All text som används får bara bestå av dessa fem olika fonts:   
 * Ebrima  
 * BigNoodleTitling  
 * Franklin Gothic  
 * Segoe UI.  
+* Yo Gothic
 
 
 ## Actionbar
@@ -25,6 +26,14 @@
 ## Sökruta
 
 **Höjd:** Sökrutor skall ha höjden **40px.**
+
+**Ikoner:** Sökrutors ikoner skall vara **24x24.**
+
+**Text:** Storlek skall vara 19px och färg skall vara **#95989A.**
+
+## Knappar
+
+
 
 
 
