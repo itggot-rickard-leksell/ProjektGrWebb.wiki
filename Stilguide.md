@@ -52,6 +52,10 @@
 
 **Färg:** Alla knappar ska ha bakgrundsfärgen **#F2F2F2** eller **vit/#FFFFFF**
 
+## Listor
+
+**Ikoner:** Varje lista skall innehålla bilder som representerar varje listobjekt. Storleken på dessa skall vara **24x24** med en margin från vänstra kanten på **7px.**
+
 
 
 
