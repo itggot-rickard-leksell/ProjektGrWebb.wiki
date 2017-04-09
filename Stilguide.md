@@ -2,7 +2,11 @@
 
 ## Allmäna riktlinjer
 
-**Text:** All text som används får bara bestå av dessa fyra olika fonts: **Ebrima, BigNoodleTitling, Franklin Gothic och Segoe UI.  **
+**Text:** All text som används får bara bestå av dessa fyra olika fonts:   
+* Ebrima  
+* BigNoodleTitling  
+* Franklin Gothic  
+* Segoe UI.  
 
 
 ## Actionbar
@@ -13,6 +17,15 @@
 **Skugga:** Actionbarens skugga skall vara: **Offset-x: 0, Offset-y: 3, Blur-radius: 6**  
 
 **Färg:** Den primära färgen för Cab+ är **#F2F2F2**, denna färg skall användas i actionbaren.
+
+**Textstorlek:** Text inuti actionbaren skall ha storleken **25px.**
+
+**Textfärg:** För att få bra kontrast skall text i actionbar vara **svart/#000000.**
+
+## Sökruta
+
+**Höjd:** Sökrutor skall ha höjden **40px.**
+
 
 
 
