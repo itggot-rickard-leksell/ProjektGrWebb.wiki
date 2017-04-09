@@ -18,6 +18,12 @@
 * Segoe UI.  
 * Yo Gothic
 
+**Textfärg:** Färger som får användas för text är följande:
+* Svart/#000000
+* Grå: #95989A, #848484, #828282
+* 
+
+
 **Skugga:** Skuggor som får användas:
 * **Offset-x: 0, Offset-y: 3, Blur-radius: 6, Färg: #888888**  
 * **Offset-x: 0, Offset-y: 7, Blur-radius: 10, Färg #888888**  
@@ -58,6 +64,8 @@
 ## Stegutföranden/Steppers
 
 **Ikoner:** Varje  skall innehålla bilder som representerar varje listobjekt. Storleken på dessa skall vara **24x24** med en margin från vänstra kanten på **7px.**
+
+**Centrering:** Ikoner, text och annat skall vara centrerat i y-led för varje steg.
 
 
 
