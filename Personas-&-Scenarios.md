@@ -20,3 +20,5 @@ Det är måndag och klockan är åtta på morgonen. Gustav har prov första lekt
 ### Sylvia
 
 Det är söndag, Sylvias favoritdag. Under dessa dagar gör Sylvia många olika aktiviter med sina väninnor. Hon har precis vaknat och gjort i ordning sig. Hon skall till parken med sina jämnåriga och ta en morgonpromenad. Hon tar bussen till parkens närmsta busshållsplats och promenerar sedan. När hon promenerar klart är det dags att åka till en bouldturnering som sker idag. Boulebanan ligger ett hyfsat långt tag bortom deras egna hus, vilket gör att bussen tillbaka inte är ett så smart val, då de inte orkar gå från hemmet till boulebanan. Promenaden de tog innan blev väldigt lång, och de har ganska bråttom att ta sig till boulebanan. De installerar appen Cab+, öppnar den och går in på profil-tabben och skriver in sina uppgifter. När de gjort det beställer dem en taxi. Taxin är redo inom kort och de är påväg till turneringen.  
+
+En annan dag vill Sylvia veta hur mycket hon betalade när hon åkte med Cab+ den första Mars 2017. Hon går därför in på appen och navigerar sig till historik-sidan och hittar därmed smidigt alla sina åkturer med kostnad, datum och destination. 
