@@ -1,1 +1,1 @@
-Min app, Cab+, kommer kunna göra så att folk snabbare kommer kunna få tag i en taxi så att de aldrig kommer mer för sent. Appen kommer göra det möjligt att en taxi kommer finnas direkt tillgänglig till dig på ett angivet ställe. Så att du på några sekunder lätt kan komma iväg dit du skall.
+Min app, Cab+, kommer kunna göra så att folk snabbare kommer kunna få tag i en taxi så att de aldrig kommer mer för sent. Appen kommer göra det möjligt att en taxi kommer finnas direkt tillgänglig till dig på ett angivet ställe. Så att du på några sekunder lätt kan komma iväg dit du ska.
