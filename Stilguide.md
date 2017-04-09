@@ -6,6 +6,7 @@
 
 **Borders:** När borders används, skall de vara **1px** med färgen **#95989A** eller **svart/#000000**.  
 Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
+* 2px
 * 4px
 * 6px
 * 10px
@@ -73,7 +74,8 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 
 **Ikoner**: Vid navigationssidan skall ikonerna vara **24x24** och ha en margin på **16px** från vänstra kanten.
 
-**Text:** Text som leder till andra sidor i navigationssidan skall ha storleken **36px.** och ha en **80% opacity.**
+**Text:** Text som leder till andra sidor i navigationssidan skall ha storleken **36px** och ha en **80% opacity.**
+
 
 
 
