@@ -27,7 +27,7 @@ Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 * Blå: **#2C3C7A**
 
 
-**Skugga:** Skuggor som får användas:
+**Skugga:** Om någonting skall ha en skugga, måste någon av dessa användas:
 * **Offset-x: 0, Offset-y: 3, Blur-radius: 6, Färg: #888888**  
 * **Offset-x: 0, Offset-y: 7, Blur-radius: 10, Färg #888888**  
 
