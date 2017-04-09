@@ -4,12 +4,12 @@
 
 **Bakgrund:** Bakgrundsfärgen skall alltid vara **#E6E6E6.**
 
-**Borders:** När borders används, skall de vara **1px** med färgen **#95989A** eller **svart/#000000**. Om kanterna skall vara rundade skall de vara någon av nedanstående:
+**Borders:** När borders används, skall de vara **1px** med färgen **#95989A** eller **svart/#000000**.  
+Om kanterna skall vara **rundade** skall de vara någon av nedanstående:
 * 4px
 * 6px
 * 10px
 * 21px
-
 
 **Text:** All text som används får bara bestå av dessa fem olika fonts:   
 * Ebrima  
@@ -19,9 +19,11 @@
 * Yo Gothic
 
 **Textfärg:** Färger som får användas för text är följande:
-* Svart/#000000
-* Grå: #95989A, #848484, #828282
-* 
+* **Svart/#000000**
+* Grå: **#95989A, #848484, #828282**
+* Röd: **#FF0000**
+* Grön: **#209A18**
+* Blå: **#2C3C7A**
 
 
 **Skugga:** Skuggor som får användas:
@@ -67,6 +69,11 @@
 
 **Centrering:** Ikoner, text och annat skall vara centrerat i y-led för varje steg.
 
+## Navigation
+
+**Ikoner**: Vid navigationssidan skall ikonerna vara **24x24** och ha en margin på **16px** från vänstra kanten.
+
+**Text:** Text som leder till andra sidor i navigationssidan skall ha storleken **36px.** och ha en **80% opacity.**
 
 
 
